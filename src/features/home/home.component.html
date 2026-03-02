@@ -1,0 +1,23 @@
+<ActionBar flat="true" androidContentInset="0" class="bg-raised">
+    <GridLayout columns="*, auto" width="100%" class="p-2">
+        <Label row="0" col="0" text="Cin-O-Rama" fontSize="24" class="font-bold text-accent" verticalAlignment="center"
+            horizontalAlignment="left"></Label>
+        <Image row="0" col="1" src="~/assets/popcorn.png" width="40" height="40" verticalAlignment="center"
+            horizontalAlignment="right" />
+    </GridLayout>
+</ActionBar>
+<!-- ListView is a native UI component used to display a vertical list -->
+<ListView class="bg-base" height="100%" separatorColor="transparent" [items]="movieService.getMovies()"
+    (itemTap)="onMovieTap($event)">
+    <ng-template let-item="item" class="border-accent">
+        <GridLayout height="280" borderWidth="1" borderRadius="16" class="bg-surface border-accent" rows="*, auto, auto"
+            , columns="*" margin="12 10 16 10" , padding="0">
+            <image borderRadius="16" row="0" margin="0" stretch="aspectFill" [src]="item.image"></image>
+            <label row="1" margin="10 10 0 10" class="text-primary" fontSize="18" textWrap="false"
+                [text]="item.title"></label>
+            <label row="2" margin="0 10 10 10" class="text-secondary" fontSize="14" textWrap="true"
+                [text]="item.description">
+            </label>
+        </GridLayout>
+    </ng-template>
+</ListView>

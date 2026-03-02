@@ -1,0 +1,191 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ═══════════════════════════════════════════════
+   CIN-O-RAMA — Color Palette
+   Old Hollywood · Light & Dark
+   ═══════════════════════════════════════════════ */
+
+/* ── TOKENS ─────────────────────────────────────
+   Shared across both modes
+   ─────────────────────────────────────────────── */
+:root {
+  --gold: #c9a84c; /* Projection Gold  — accent, CTAs, stars     */
+  --red: #8b1a1a; /* Velvet Curtain   — primary action, badges   */
+  --amber: #f5c6a0; /* Amber Glow       — text on red, warm tints  */
+}
+
+/* ── DARK MODE ───────────────────────────────────
+   "The Velvet House" — deep, moody, after midnight
+   ─────────────────────────────────────────────── */
+
+/* Backgrounds */
+.ns-dark .bg-base {
+  background-color: #0e0a07;
+} /* Midnight Screen — page/screen root    */
+.ns-dark .bg-surface {
+  background-color: #1a1208;
+} /* Darkroom        — cards, sheets       */
+.ns-dark .bg-raised {
+  background-color: #221810;
+} /* Velvet Booth    — elevated surfaces   */
+.ns-dark .bg-accent {
+  background-color: #8b1a1a;
+} /* Velvet Curtain  — action bg, badges   */
+.ns-dark .bg-gold {
+  background-color: #c9a84c;
+} /* Projection Gold — highlight bg        */
+
+/* Text */
+.ns-dark .text-primary {
+  color: #f0e6d3;
+} /* Marquee Ivory — headings, body copy   */
+.ns-dark .text-secondary {
+  color: #b8a48e;
+} /* Aged Print    — supporting text       */
+.ns-dark .text-muted {
+  color: #7a6a58;
+} /* Worn Ticket   — placeholders, captions*/
+.ns-dark .text-accent {
+  color: #c9a84c;
+} /* Projection Gold — links, highlights   */
+.ns-dark .text-danger {
+  color: #f5c6a0;
+} /* Amber Glow    — text on red surfaces  */
+
+/* Borders */
+.ns-dark .border {
+  border-color: #2a2018;
+} /* Carbon Reel   — dividers, outlines    */
+.ns-dark .border-accent {
+  border-color: #c9a84c;
+} /* Projection Gold — focused inputs     */
+
+/* Labels / Badges */
+.ns-dark .label-primary {
+  background-color: #8b1a1a;
+  color: #f5c6a0;
+} /* NOW SHOWING etc.  */
+.ns-dark .label-accent {
+  background-color: #c9a84c;
+  color: #0e0a07;
+} /* Featured, New     */
+.ns-dark .label-muted {
+  background-color: #2a2018;
+  color: #7a6a58;
+} /* Genre, Runtime    */
+
+/* Action Bar */
+.ns-dark .actionbar {
+  background-color: #1a1208;
+  color: #f0e6d3;
+}
+
+/* Buttons */
+.ns-dark .btn-primary {
+  background-color: #8b1a1a;
+  color: #f5c6a0;
+}
+.ns-dark .btn-secondary {
+  background-color: #2a2018;
+  color: #f0e6d3;
+}
+.ns-dark .btn-accent {
+  background-color: #c9a84c;
+  color: #0e0a07;
+}
+
+/* Input */
+.ns-dark .input {
+  background-color: #1a1208;
+  color: #f0e6d3;
+  border-color: #2a2018;
+}
+
+/* ── LIGHT MODE ──────────────────────────────────
+   "The Matinée" — warm cream, afternoon sunlight
+   ─────────────────────────────────────────────── */
+
+/* Backgrounds */
+.ns-light .bg-base {
+  background-color: #faf5ee;
+} /* Popcorn Linen  — page/screen root    */
+.ns-light .bg-surface {
+  background-color: #f0e6d3;
+} /* Lobby Cream    — cards, sheets       */
+.ns-light .bg-raised {
+  background-color: #e8dcc8;
+} /* Usherette Tan  — elevated surfaces   */
+.ns-light .bg-accent {
+  background-color: #8b1a1a;
+} /* Velvet Curtain — action bg, badges   */
+.ns-light .bg-gold {
+  background-color: #c9a84c;
+} /* Projection Gold — highlight bg       */
+
+/* Text */
+.ns-light .text-primary {
+  color: #1a0f07;
+} /* Nitrate Black  — headings, body copy  */
+.ns-light .text-secondary {
+  color: #5c4a35;
+} /* Old Mahogany   — supporting text      */
+.ns-light .text-muted {
+  color: #a89070;
+} /* Faded Playbill — placeholders         */
+.ns-light .text-accent {
+  color: #8b1a1a;
+} /* Velvet Curtain — links, highlights    */
+.ns-light .text-gold {
+  color: #9a7a28;
+} /* Deep Gold      — gold on light bg     */
+
+/* Borders */
+.ns-light .border {
+  border-color: #e8dcc8;
+} /* Usherette Tan  — dividers, outlines   */
+.ns-light .border-accent {
+  border-color: #8b1a1a;
+} /* Velvet Curtain — focused inputs       */
+
+/* Labels / Badges */
+.ns-light .label-primary {
+  background-color: #8b1a1a;
+  color: #f5c6a0;
+} /* NOW SHOWING etc.  */
+.ns-light .label-accent {
+  background-color: #c9a84c;
+  color: #1a0f07;
+} /* Featured, New     */
+.ns-light .label-muted {
+  background-color: #e8dcc8;
+  color: #a89070;
+} /* Genre, Runtime    */
+
+/* Action Bar */
+.ns-light .actionbar {
+  background-color: #f0e6d3;
+  color: #1a0f07;
+}
+
+/* Buttons */
+.ns-light .btn-primary {
+  background-color: #8b1a1a;
+  color: #f5c6a0;
+}
+.ns-light .btn-secondary {
+  background-color: #e8dcc8;
+  color: #1a0f07;
+}
+.ns-light .btn-accent {
+  background-color: #c9a84c;
+  color: #1a0f07;
+}
+
+/* Input */
+.ns-light .input {
+  background-color: #f0e6d3;
+  color: #1a0f07;
+  border-color: #e8dcc8;
+}

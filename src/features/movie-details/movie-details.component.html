@@ -1,0 +1,27 @@
+<ActionBar flat="true" androidContentInset="0" class="bg-raised" [title]="movie?.title">
+    <GridLayout col="*, auto" rows="*, auto" width="100%" class="p-2">
+        <Label row="0" col="0" [text]="movie?.title" fontSize="24" class="font-bold text-accent pb-2"
+            verticalAlignment="center" horizontalAlignment="center"></Label>
+        <Label row="1" col="0" text="Movie Details" fontSize="12" class="text-accent" verticalAlignment="center"
+            horizontalAlignment="center"></Label>
+    </GridLayout>
+</ActionBar>
+<GridLayout rows="*, auto">
+    <!-- Scrollable Content -->
+    <ScrollView row="0" height="100%">
+        <StackLayout class="bg-surface">
+            <image margin="0" borderRadius="0 0 12 12" stretch="aspectFill" [src]="movie?.image"></image>
+            @for (detail of movie?.details; track $index) {
+            <StackLayout padding="10 20">
+                <label marginTop="15" , fontSize="18" , fontWeight="700" , class="text-primary" , textWrap="true" ,
+                    [text]="detail.title"></label>
+                <label fontSize="16" , class="text-secondary" , textWrap="true" , [text]="detail.body">
+                </label>
+            </StackLayout>
+            }
+        </StackLayout>
+    </ScrollView>
+    <GridLayout row="1" padding="12" class="bg-surface">
+        <Button (tap)="onBackTap()" borderRadius="16" padding="6" class="btn-primary" width="40%"  text="Go Back"></Button>
+    </GridLayout>
+</GridLayout>

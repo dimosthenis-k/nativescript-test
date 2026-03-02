@@ -1,0 +1,11 @@
+# NativeScript Notes
+
+## Placing Application Assets
+- The best practice is to place the applications assets in the `src/assets` directory (project root level), and reference them like `~/assets/image.png` when used.
+
+### Platform Specific Assets
+Platform Specific Assets can be placed under the corresponding directory inside `App_Resources`. This is commonly used when we need different assets for different platforms, like app icons, splash screens, etc. This should be used at a minimum.
+
+
+
+The `~` tilde resolves in the project's root directory, and during the `ns build` phase, NativeScript automatically copies the assets under the plaftorm-specific directories.
